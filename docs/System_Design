@@ -1,28 +1,32 @@
 CampusPark/
 │
-├── Login & Account/
-│   ├── Login
-│   └── Sign Up
+├── Welcome & Sign Up/
+│   ├── Welcome Page
+│   └── Sign Up / Login
 │
 ├── Dashboard/
 │   └── Student Dashboard
 │
 ├── Vehicle Registration/
-│   ├── Registration Form
-│   ├── Registration Status
-│   └── Registered Vehicle
+│   └── Vehicle Registration Form
 │
-├── QR Sticker/
-│   └── Digital QR Code
+├── Registration Status/
+│   └── Application Status
 │
-├── Parking Information/
+├── My Registered Vehicle/
+│   └── Registered Vehicle Details
+│
+├── Digital QR Sticker/
+│   └── Vehicle QR Code
+│
+├── Campus Parking Information/
 │   ├── Parking Locations
 │   ├── Parking Availability
 │   └── Parking Guidelines
 │
-├── Parking Violations/
+├── My Parking Violations/
 │   ├── Violation Records
-│   └── Appeal
+│   └── Submit Appeal
 │
 └── Settings/
     ├── Edit Profile
